@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cvs-temporal-audit"
+version = "1.0.0"
+description = "Lightweight offline temporal evaluation toolkit for Critical View of Safety (CVS) surgical AI auditing."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.23",
+    "pandas>=1.5",
+]
+
+[tool.setuptools.packages.find]
+include = ["cvs_audit*"]
