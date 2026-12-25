@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Data, weights & credentials (never commit)
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.safetensors
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.jpeg
+*.png
+*.tiff
+*.tif
+*.pdf
+*.zip
+*.tar
+*.gz
+token.json
+credentials.json
+kaggle.json
+.env
